@@ -4,6 +4,12 @@
     {
         static void Main(string[] args)
         {
+            const decimal PreisRaum1 = 180m;
+            const decimal PreisRaum2 = 240m;
+            const decimal PreisRaum3 = 300m;
+            const decimal PreisRaum4 = 360m;
+            const decimal PreisRaum5 = 420m;
+
             Console.WriteLine("Räume:");
             Console.WriteLine("Raum 1: 12m², 180Fr./Monat");
             Console.WriteLine("Raum 2: 16m², 240Fr./Monat, + Schlagzeug");
@@ -16,23 +22,23 @@
             string EingabeRaum = Console.ReadLine();
             if (int.TryParse(EingabeRaum, out int Raum) && Raum >= 1 && Raum <= 5)
             {
-                int PreisMonat = 0;
+                decimal PreisMonat;
                 switch (Raum)
                 {
                     case 1:
-                        PreisMonat = 180;
+                        PreisMonat = PreisRaum1;
                         break;
                     case 2:
-                        PreisMonat = 240;
+                        PreisMonat = PreisRaum2;
                         break;
                     case 3:
-                        PreisMonat = 300;
+                        PreisMonat = PreisRaum3;
                         break;
                     case 4:
-                        PreisMonat = 360;
+                        PreisMonat = PreisRaum4;
                         break;
                     case 5:
-                        PreisMonat = 420;
+                        PreisMonat = PreisRaum5;
                         break;
                 }
 
@@ -49,8 +55,8 @@
                         Console.WriteLine($"Raum {Raum} pro Stunde: {Stunden} * 15 = {Stunden * 15}Fr.");
                         Console.WriteLine($"Raum {Raum} pro Monat: {PreisMonat}Fr.");
 
-                        int MinPreis = Math.Min(Stunden * 15, PreisMonat);
-                        int MaxPreis = Math.Max(Stunden * 15, PreisMonat);
+                        decimal MinPreis = Math.Min(Stunden * 15, PreisMonat);
+                        decimal MaxPreis = Math.Max(Stunden * 15, PreisMonat);
                         Console.WriteLine($"\nGesammt: {MinPreis}Fr.");
                     }
                     else
@@ -76,7 +82,7 @@
 
             }
             else
-                Console.WriteLine("Bitte geben Sie eine gültige Zahl ein. ");
+                Console.WriteLine("Bitte geben Sie eine gültige Zahl ein.");
         }
     }
 }
