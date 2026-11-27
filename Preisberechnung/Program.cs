@@ -76,7 +76,7 @@
 
             }
             else
-                Console.WriteLine("Bitte geben Sie eine gültige Zahl ein.");
+                Console.WriteLine("Bitte geben Sie eine gültige Zahl ein. ");
         }
     }
 }
