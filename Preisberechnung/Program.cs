@@ -4,7 +4,7 @@
     {
         static void Main(string[] args)
         {
-            const decimal PreisRaum1 = 180m;
+            const decimal PreisRaum1 = 180m; // Decimal wegen Preisangaben 
             const decimal PreisRaum2 = 240m;
             const decimal PreisRaum3 = 300m;
             const decimal PreisRaum4 = 360m;
@@ -22,7 +22,7 @@
             string EingabeRaum = Console.ReadLine();
             if (int.TryParse(EingabeRaum, out int Raum) && Raum >= 1 && Raum <= 5)
             {
-                decimal PreisMonat;
+                decimal PreisMonat = 0;
                 switch (Raum)
                 {
                     case 1:
@@ -48,7 +48,7 @@
                 if (MitgliedJaNein.ToLower() == "j")
                 { 
                     Console.Write("Wie viele Stunden möchten Sie mieten?: ");
-                    string EingabeStunden = Console.ReadLine();
+                    string EingabeStunden = Console.ReadLine(); // Später Parse in int, und prüfung ob es gültig ist
                     if (int.TryParse(EingabeStunden, out int Stunden) && Stunden >= 1 && Stunden <= 744)
                     {
                         Console.WriteLine("\nBerechnung:");
